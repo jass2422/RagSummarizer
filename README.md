@@ -68,9 +68,6 @@ running side by side — no CORS fiddling needed locally.
 | POST   | `/api/documents/{id}/query`    | `{"question": "..."}`        |
 | DELETE | `/api/documents/{id}`          | Drop an index                |
 
-## Notes for the TCS network / hackathon judging
-
-- `VERIFY_SSL=false` + `httpx.Client(verify=...)` is the direct equivalent
   of the `NODE_TLS_REJECT_UNAUTHORIZED=0` step in the vibe-coding tool setup
   — needed for the corporate SSL proxy in front of `genailab.tcs.in`.
 - Chroma persists to disk per `doc_id`, so re-uploading the same file across
